@@ -114,9 +114,7 @@
     "sort_ascending": true,
     "sorting_column": 0
   },
-  "open_jobsets": [
-    "../kicad-project-success/kicad-project.kicad_jobset"
-  ],
+  "open_jobsets": [],
   "project": {
     "files": []
   },
